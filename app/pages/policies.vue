@@ -1,0 +1,14 @@
+<script setup lang="ts">
+useSeoMeta({ title: 'Policies', description: 'WFKservices information about bookings, payments, cancellations and privacy.' })
+</script>
+<template>
+  <section class="page-hero compact"><div class="shell narrow"><span class="eyebrow">CUSTOMER INFORMATION</span><h1>Our <em>policies.</em></h1><p>Information to help you understand your booking and payment.</p></div></section>
+  <section class="section shell legal-layout"><aside><span class="eyebrow">ON THIS PAGE</span><a href="#bookings">Bookings</a><a href="#payments">Payments</a><a href="#cancellations">Cancellations &amp; refunds</a><a href="#privacy">Privacy</a><a href="#contact">Questions</a></aside><div class="legal-content">
+    <article id="bookings"><h2>1. Bookings and service scope</h2><p>Cleaning work should be agreed in advance, including the service, property, timing and price. The website does not create an automatic booking. A booking is confirmed separately by WFKservices.</p></article>
+    <article id="payments"><h2>2. Payments</h2><p>Use the Payments page only to pay an agreed amount. Enter your booking or invoice reference and the amount due in GBP. Card payments are processed on Stripe's hosted checkout. A confirmed payment does not change the agreed scope of your service.</p></article>
+    <article id="cancellations"><h2>3. Cancellations and refunds</h2><p>Contact WFKservices through your booking correspondence to request a cancellation, change or refund. Any applicable terms and statutory rights will be respected; the agreed booking terms determine the applicable arrangements.</p></article>
+    <article id="privacy"><h2>4. Privacy</h2><p>To create a payment, this website sends your booking reference and amount to Stripe. Payment information you enter on Stripe's hosted page, including card or bank details, is handled by Stripe. This website does not store your payment details or maintain a customer database. Stripe's own privacy information applies to its processing.</p><p>Payment confirmation uses your checkout session identifier to verify the transaction with Stripe. Do not share your confirmation URL with others.</p><a href="https://stripe.com/privacy" target="_blank" rel="noopener noreferrer" class="text-link">Stripe privacy policy ↗</a></article>
+    <article id="contact"><h2>5. Questions</h2><p>WFK Services Ltd, 38 Windlass House, 21 Schooner Road, London E16 2PW, United Kingdom.</p><p>If you have questions about these policies, the agreed terms or your payment, use your original booking correspondence to contact WFKservices.</p><NuxtLink to="/contact" class="text-link">Contact information ↗</NuxtLink></article>
+    <p class="muted">These are draft website policies. Confirm business-specific terms and privacy information before public launch.</p>
+  </div></section>
+</template>
